@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerencia de Transporte y Movilidad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="screens-wrapper">
+
+    <!-- ==================== PANTALLA 1: Address screen 2 ==================== -->
+    <div class="screen-column">
+      <span class="screen-label">Address screen 2</span>
+      <div class="phone-frame">
+        <div class="notch"></div>
+        
+        <div class="status-bar">
+          <div class="status-icons">
+            <span>•••</span>
+            <span>WiFi</span>
+            <span>🔋</span>
+          </div>
+        </div>
+
+        <header class="app-header">
+          <div class="header-top">
+            <button class="back-btn" aria-label="Volver">&#8592;</button>
+            <h1>Gerencia de transporte y Mobilidad</h1>
+          </div>
+          <div class="search-icon">&#128269;</div>
+        </header>
+
+        <section class="map-box">
+          <span>MAPA</span>
+        </section>
+
+        <section class="route-controls">
+          <div class="action-row">
+            <button class="btn-cyan btn-large">Buscar Rutas</button>
+            <button class="btn-voice">IA de<br>voz</button>
+          </div>
+          <div class="input-row">
+            <label class="pill-label">Desde:</label>
+            <input type="text" class="dark-input">
+          </div>
+          <div class="input-row">
+            <label class="pill-label">Hasta:</label>
+            <input type="text" class="dark-input">
+          </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="bottom-section">
+          <div class="filter-header-bar">
+            <span>Filtro</span>
+            <span>si</span>
+            <span>no</span>
+          </div>
+
+          <div class="filter-grid">
+            <span class="pill-label small">Tiempo</span>
+            <input type="checkbox" class="cyan-checkbox" name="tiempo-si">
+            <input type="checkbox" class="cyan-checkbox" name="tiempo-no">
+
+            <span class="pill-label small">distancia</span>
+            <input type="checkbox" class="cyan-checkbox" name="dist-si">
+            <input type="checkbox" class="cyan-checkbox" name="dist-no">
+
+            <span class="pill-label small">economico</span>
+            <input type="checkbox" class="cyan-checkbox" name="econ-si">
+            <input type="checkbox" class="cyan-checkbox" name="econ-no">
+          </div>
+          <div class="white-line"></div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ==================== PANTALLA 2: Address screen 3 ==================== -->
+    <div class="screen-column">
+      <span class="screen-label">Address screen 3</span>
+      <div class="phone-frame">
+        <div class="notch"></div>
+
+        <div class="status-bar">
+          <div class="status-icons">
+            <span>•••</span>
+            <span>WiFi</span>
+            <span>🔋</span>
+          </div>
+        </div>
+
+        <header class="app-header">
+          <div class="header-top">
+            <button class="back-btn" aria-label="Volver">&#8592;</button>
+            <h1>Gerencia de transporte y Mobilidad</h1>
+          </div>
+          <p class="sub-heading">Para casos especiales:</p>
+          <div class="search-icon">&#128269;</div>
+        </header>
+
+        <section class="map-box">
+          <span>MAPA</span>
+        </section>
+
+        <section class="route-controls">
+          <div class="action-row">
+            <button class="btn-cyan btn-large">Buscar Rutas</button>
+            <button class="btn-voice">IA de<br>voz</button>
+          </div>
+          <div class="input-row">
+            <label class="pill-label">Desde:</label>
+            <input type="text" class="dark-input">
+          </div>
+          <div class="input-row">
+            <label class="pill-label">Hasta:</label>
+            <input type="text" class="dark-input">
+          </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="bottom-section special-cases">
+          <div class="question-pill">¿Persona discapacitada?</div>
+          <div class="yes-no-row">
+            <button class="btn-cyan btn-yn">SI</button>
+            <button class="btn-cyan btn-yn">NO</button>
+          </div>
+
+          <div class="question-pill">¿Madre con bebé?</div>
+          <div class="yes-no-row">
+            <button class="btn-cyan btn-yn">SI</button>
+            <button class="btn-cyan btn-yn">NO</button>
+          </div>
+
+          <div class="question-pill">¿Otro caso?</div>
+          <input type="text" class="cyan-text-input" placeholder="Descríbalo:">
+
+          <button class="btn-cyan btn-apply">Aplicar filtros</button>
+        </section>
+      </div>
+    </div>
+
+    <!-- ==================== PANTALLA 3: Address screen 4 ==================== -->
+    <div class="screen-column">
+      <span class="screen-label">Address screen 4</span>
+      <div class="phone-frame">
+        <div class="notch"></div>
+
+        <div class="status-bar">
+          <div class="status-icons">
+            <span>•••</span>
+            <span>WiFi</span>
+            <span>🔋</span>
+          </div>
+        </div>
+
+        <header class="app-header">
+          <div class="header-top">
+            <button class="back-btn" aria-label="Volver">&#8592;</button>
+            <h1>Gerencia de transporte y Mobilidad</h1>
+          </div>
+          <p class="sub-heading">Para rutas simples:</p>
+          <div class="search-icon">&#128269;</div>
+        </header>
+
+        <section class="map-box">
+          <span>MAPA</span>
+        </section>
+
+        <section class="route-controls">
+          <div class="action-row">
+            <button class="btn-cyan btn-large">Buscar Rutas</button>
+            <button class="btn-voice">IA de<br>voz</button>
+          </div>
+          <div class="input-row">
+            <label class="pill-label">Desde:</label>
+            <input type="text" class="dark-input">
+          </div>
+          <div class="input-row">
+            <label class="pill-label">Hasta:</label>
+            <input type="text" class="dark-input">
+          </div>
+        </section>
+
+        <hr class="divider">
+
+        <section class="bottom-section effort-section">
+          <div class="effort-title-box">Calculo de esfuerzo:</div>
+
+          <div class="input-row">
+            <label class="pill-label">Desde:</label>
+            <input type="text" class="dark-input">
+          </div>
+          <div class="input-row">
+            <label class="pill-label">Hasta:</label>
+            <input type="text" class="dark-input">
+          </div>
+
+          <div class="effort-tree">
+            <div class="pill-label effort-main">Esfuerzo:</div>
+            <div class="tree-lines">
+              <span class="line top"></span>
+              <span class="line mid"></span>
+              <span class="line bot"></span>
+            </div>
+            <div class="effort-options">
+              <button class="effort-opt">elevado</button>
+              <button class="effort-opt">medio</button>
+              <button class="effort-opt">bajo</button>
+            </div>
+          </div>
+
+          <div class="question-pill small-text">¿Desea una ruta economica y saludabe?</div>
+          
+          <div class="yes-no-row final-yn">
+            <div class="si-wrapper">
+              <button class="btn-cyan btn-yn">SI</button>
+              <span class="ai-badge">(Una IA aplicara los filtros para su ruta)</span>
+            </div>
+            <button class="btn-cyan btn-yn">NO</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
